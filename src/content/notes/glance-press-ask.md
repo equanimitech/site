@@ -32,6 +32,10 @@ A seedling. Scaffolding for a fuller note, parked while it is thought through.
 
 **The dynamic.** Cost falls and frequency rises as you go down. Work precipitates: Ask, then cache to Press, then settle to Glance. The discipline is to let recurring work fall to cheaper surfaces, not keep re-asking. This is the old rule made automatic: a recurring conversational command is a smell, it means a missing button, and now the engine mints the button.
 
+**Three senses.** Glance is See, Press is Touch, Ask is Say.
+
+**The exception.** Consent must never descend. "Continue? [Y/n]" is consent decayed into a Press; it stays an Ask, as a judgment question whose answer is the consent.
+
 **Answers the provocation.** Voice is not a fourth rung; it is a modality of Ask. Chat is where the new lives, not where everything ends up.
 
 **Worked example.** A notification rides all three: it appears through Glance, is dismissed through Press, is resolved through Ask.
